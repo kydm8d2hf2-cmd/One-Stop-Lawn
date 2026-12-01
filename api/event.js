@@ -99,7 +99,11 @@ const ALLOWED_EVENTS = new Set([
   "onboarding_step_8",
   // v1.22: a launch that finds a photo-picker stamp under ten minutes old, i.e. the app
   // was killed while the camera or gallery was open. Diagnostic only.
-  "app_restarted_after_photo"
+  "app_restarted_after_photo",
+  // v1.23: Android browser-component age bracket, once per install. Buckets, not models.
+  "webview_lt87",
+  "webview_87_91",
+  "webview_92plus"
 ]);
 
 // Defensive cap on the free-text fields. Nothing legitimate approaches these.
