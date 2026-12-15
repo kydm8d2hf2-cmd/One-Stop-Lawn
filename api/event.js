@@ -103,7 +103,19 @@ const ALLOWED_EVENTS = new Set([
   // v1.23: Android browser-component age bracket, once per install. Buckets, not models.
   "webview_lt87",
   "webview_87_91",
-  "webview_92plus"
+  "webview_92plus",
+  // v1.24: no readable browser version; and which locked feature a free user reached for.
+  "webview_unknown",
+  "locked_tap_ai",
+  "locked_tap_photo_id",
+  "locked_tap_tasks",
+  "locked_tap_reports",
+  "locked_tap_journal_photo",
+  "locked_tap_wall",
+  "locked_tap_shed",
+  "locked_tap_baseline",
+  "paywall_free_offer",
+  "locked_tap_soil_scan"
 ]);
 
 // Defensive cap on the free-text fields. Nothing legitimate approaches these.
