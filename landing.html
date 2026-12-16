@@ -507,12 +507,11 @@
   /* === Pricing === */
   .pricing-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: 18px;
     margin-top: 48px;
   }
-  @media (max-width: 900px) { .pricing-grid { grid-template-columns: repeat(2, 1fr); } }
-  @media (max-width: 540px) { .pricing-grid { grid-template-columns: 1fr; gap: 16px; } }
+  @media (max-width: 900px) { .pricing-grid { grid-template-columns: 1fr; gap: 22px; max-width: 440px; margin-left: auto; margin-right: auto; } }
 
   .price-card {
     padding: 28px 22px 24px;
@@ -527,7 +526,7 @@
     box-shadow: 0 0 0 1px var(--accent), var(--shadow-paper);
     transform: translateY(-4px);
   }
-  @media (max-width: 540px) { .price-card.featured { transform: none; } }
+  @media (max-width: 900px) { .price-card.featured { transform: none; } }
 
   .price-tag {
     position: absolute;
@@ -812,7 +811,7 @@
       </a>
     </div>
 
-    <p class="hero-note">14-day free trial &middot; No account required &middot; Plans from $1.99/month</p>
+    <p class="hero-note">Free to use &middot; No account required &middot; Premium from $14.99/year</p>
   </div>
 </header>
 
@@ -838,7 +837,7 @@
       <div class="section-eyebrow">Why One Stop Lawn</div>
       <h2>Built for the lawns of people who actually care.</h2>
       <p class="lede">
-        Free apps are free because they're selling you something. We chose a different path.
+        Most lawn apps exist to sell you their own products. We don't have any.
       </p>
     </div>
 
@@ -868,7 +867,7 @@
 </section>
 
 <!-- FEATURES -->
-<section>
+<section id="features">
   <div class="container">
     <div class="section-head">
       <div class="section-eyebrow">What's Inside</div>
@@ -909,7 +908,7 @@
           <line x1="12" y1="30" x2="32" y2="30" stroke="#b88a3a" stroke-width="1" opacity="0.5"/>
         </svg>
         <h3>Lawn Journal</h3>
-        <p>Photos, notes, applications, watering — every event tagged by zone, every entry searchable. The lawn diary you'll actually keep.</p>
+        <p>Notes, applications, watering — every event tagged by zone, every entry searchable. Add photos with Premium. The lawn diary you'll actually keep.</p>
       </div>
 
       <div class="feature-card">
@@ -955,7 +954,7 @@
 <div class="rule-ornate">&#10086; &middot; &#10086; &middot; &#10086;</div>
 
 <!-- COMPARISON -->
-<section class="compare">
+<section class="compare" id="compare">
   <div class="container">
     <div class="section-head">
       <div class="section-eyebrow">vs The Other Apps</div>
@@ -979,7 +978,7 @@
         <tbody>
           <tr>
             <td class="feat-name">AI weed/insect/fungus ID</td>
-            <td class="osl-col-cell">100/mo (Premium)</td>
+            <td class="osl-col-cell">50/mo (Premium)</td>
             <td class="x-mark">—</td>
             <td class="x-mark">—</td>
             <td>Limited</td>
@@ -1040,46 +1039,48 @@
 </section>
 
 <!-- PRICING -->
-<section>
+<section id="pricing">
   <div class="container">
     <div class="section-head">
       <div class="section-eyebrow">Plans &amp; Pricing</div>
-      <h2>Pick a tier. Try it free for 14 days.</h2>
+      <h2>Start free. Upgrade when you want more.</h2>
       <p class="lede">
-        No account needed. Cancel anytime. Plans start at $1.99/month.
+        No account needed. The basics are free; Premium and Pro come with a 14-day free trial.
       </p>
     </div>
 
     <div class="pricing-grid">
 
       <div class="price-card">
-        <h3>Lawn Plus</h3>
-        <p class="price-tagline">Track your lawn, get AI help when you need it.</p>
-        <div class="price-amount">$12.99</div>
-        <div class="price-period">per year</div>
-        <div class="price-monthly">or $1.99/month</div>
+        <h3>Free</h3>
+        <p class="price-tagline">Keep your lawn record for as long as you like.</p>
+        <div class="price-amount">$0</div>
+        <div class="price-period">no card, no account</div>
+        <div class="price-monthly">first week: everything unlocked</div>
         <hr class="price-divider">
         <ul class="price-features">
-          <li>15 AI questions/month</li>
-          <li>1 lawn, unlimited zones</li>
+          <li>Lawn profile, 1 lawn, unlimited zones</li>
           <li>Unlimited journal entries</li>
-          <li>5 soil test entries</li>
+          <li>Soil test tracking</li>
           <li>Smart watering schedule</li>
+          <li>Seasonal plan for your grass</li>
+          <li>All calculators and the field guide</li>
         </ul>
       </div>
 
       <div class="price-card featured">
         <div class="price-tag">Recommended</div>
         <h3>Lawn Premium</h3>
-        <p class="price-tagline">100 AI requests a month — your turfgrass expert in your pocket.</p>
-        <div class="price-amount">$24.99</div>
+        <p class="price-tagline">All your lawn photos in one place, and a turfgrass expert in your pocket.</p>
+        <div class="price-amount">$14.99</div>
         <div class="price-period">per year</div>
-        <div class="price-monthly">or $3.99/month</div>
+        <div class="price-monthly">or $1.99/month</div>
         <hr class="price-divider">
         <ul class="price-features">
-          <li>100 AI requests/month (chat + photo ID)</li>
-          <li>1 lawn, unlimited zones</li>
-          <li>Unlimited soil tests</li>
+          <li>Journal photos and Wall of Fame</li>
+          <li>My Shed: equipment, warranties, receipts, manuals</li>
+          <li>50 AI requests/month (chat + photo ID)</li>
+          <li>Smart task lists</li>
           <li>PDF reports</li>
           <li>Push notifications</li>
           <li>Rachio Smart Sprinkler sync</li>
@@ -1089,38 +1090,22 @@
       <div class="price-card">
         <h3>Lawn Pro</h3>
         <p class="price-tagline">Manage multiple properties with the same precision.</p>
-        <div class="price-amount">$39.99</div>
+        <div class="price-amount">$24.99</div>
         <div class="price-period">per year</div>
-        <div class="price-monthly">or $5.99/month</div>
+        <div class="price-monthly">or $2.99/month</div>
         <hr class="price-divider">
         <ul class="price-features">
           <li>Everything in Premium</li>
-          <li>150 AI requests/month</li>
           <li>Up to 10 lawns</li>
           <li>Per-lawn Rachio sync</li>
           <li>Per-lawn PDF reports</li>
         </ul>
       </div>
 
-      <div class="price-card">
-        <h3>Lawn Enterprise</h3>
-        <p class="price-tagline">For lawn pros managing client properties.</p>
-        <div class="price-amount">$79.99</div>
-        <div class="price-period">per year</div>
-        <div class="price-monthly">or $11.99/month</div>
-        <hr class="price-divider">
-        <ul class="price-features">
-          <li>Everything in Pro</li>
-          <li>300 AI requests/month</li>
-          <li>Unlimited lawns</li>
-          <li>Customer PDF reports</li>
-        </ul>
-      </div>
-
     </div>
 
     <aside class="price-callout">
-      <strong>Cheaper than a bag of fertilizer.</strong> A 50-lb bag of quality fertilizer runs $40-60. Most lawns need 3-4 bags a year — that's $120-240 annually. Lawn Premium costs <strong>$24.99/year</strong>, less than half the price of a single bag, and pays for itself if it helps you skip even one wasted application.
+      <strong>Cheaper than a bag of fertilizer.</strong> A 50-lb bag of quality fertilizer runs $40-60. Most lawns need 3-4 bags a year — that's $120-240 annually. Lawn Premium costs <strong>$14.99/year</strong>, about a third of the price of a single bag, and pays for itself if it helps you skip even one wasted application.
     </aside>
   </div>
 </section>
@@ -1165,7 +1150,7 @@
         </span>
       </a>
     </div>
-    <p class="hero-note">14-day free trial &middot; No account required &middot; Cancel anytime</p>
+    <p class="hero-note">Free to use &middot; No account required &middot; 14-day free trial on Premium</p>
     <p class="hero-note" style="margin-top: 16px; font-size: 13px;">Got a question or feedback? <a href="https://tally.so/r/kd5xpd" id="feedback-link">Send us a note &rarr;</a></p>
   </div>
 </section>
@@ -1185,9 +1170,9 @@
 
       <div class="footer-col">
         <h4>Product</h4>
-        <a href="#">Features</a>
-        <a href="#">Pricing</a>
-        <a href="#">Compared to others</a>
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#compare">Compared to others</a>
       </div>
 
       <div class="footer-col">
@@ -1198,10 +1183,6 @@
         <a href="mailto:support@onestoplawnapp.com">Contact us</a>
       </div>
 
-      <div class="footer-col">
-        <h4>Company</h4>
-        <a href="press.html">Press &amp; media kit</a>
-      </div>
     </div>
 
     <div class="footer-bottom" style="display:block;text-align:center;">
