@@ -4,8 +4,8 @@ Terms of Service — One Stop Lawn
 
 # One Stop Lawn — Terms of Service
 
-**Effective Date:** September 18, 2026
-**App Version:** 1.15
+**Effective Date:** December 16, 2026
+**App Version:** 1.24
 **Owner:** One Stop Lawn, LLC, registered in South Carolina
 
 ---
@@ -52,14 +52,16 @@ You may NOT:
 
 ### 4.1 Subscription tiers and pricing
 
-The App offers four paid subscription tiers. Pricing is in U.S. Dollars and may vary by region per Apple App Store and Google Play pricing rules:
+The App can be used free of charge. The free plan includes your lawn profile, journal, soil test tracking, watering, seasonal plan, calculators and field guide. New installations also receive a 7-day introductory period in which paid features are unlocked without a payment method.
+
+The App offers two paid subscription tiers. Pricing is in U.S. Dollars and may vary by region per Apple App Store and Google Play pricing rules:
 
 | Tier | Monthly | Annual |
 | --- | --- | --- |
-| **Lawn Plus** | $1.99 / month | $12.99 / year |
-| **Lawn Premium** | $3.99 / month | $24.99 / year |
-| **Lawn Pro** | $5.99 / month | $39.99 / year |
-| **Lawn Enterprise** | $11.99 / month | $79.99 / year |
+| **Lawn Premium** | $1.99 / month | $14.99 / year |
+| **Lawn Pro** | $2.99 / month | $24.99 / year |
+
+**Lawn Plus** and **Lawn Enterprise** are no longer offered to new subscribers. If you already subscribe to one of them, your subscription continues on its existing terms until you cancel or change it.
 
 Each tier unlocks additional features described in the App. Pricing may change in the future; we will give you notice at least 30 days before any price change affecting your subscription, and you will have the opportunity to cancel before the new price takes effect.
 
